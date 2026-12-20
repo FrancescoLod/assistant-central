@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assistant Central</title>
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="de" href="de.html">
+<link rel="alternate" hreflang="en-GB" href="en.html">
+<link rel="icon" type="image/png" href="assets/app-symbol.png">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  // Einzige Logik der Seite: nach Systemsprache weiterleiten. Ohne JS bleiben die Links unten.
+  (function () {
+    var l = (navigator.language || "de").toLowerCase();
+    location.replace(l.indexOf("de") === 0 ? "de.html" : "en.html");
+  })();
+</script>
+</head>
+<body>
+<main class="held" style="padding:96px 22px">
+  <img class="symbol" src="assets/app-symbol.png" alt="" width="112" height="112">
+  <h1 style="font-size:40px">Assistant Central</h1>
+  <p class="unterzeile">Personal AI-ssistant</p>
+  <p><a class="knopf" href="de.html" hreflang="de">Deutsch</a> <a class="knopf zweit" href="en.html" hreflang="en-GB" lang="en-GB">English</a></p>
+</main>
+</body>
+</html>

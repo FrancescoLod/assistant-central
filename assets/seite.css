@@ -1,0 +1,183 @@
+/* Entwurf 21.12.2026 – ruhiger Auftritt nach Apple-Vorbild.
+   Reines CSS, keine externen Schriften. Hell/Dunkel folgt dem System.
+   Alle Bilder: Ausschnitte aus dem Demo-Modus (erfundene Daten) oder gezeichnet. */
+
+:root {
+  --bg: #ffffff;
+  --bg-2: #f5f5f7;
+  --text: #1d1d1f;
+  --text-2: #6e6e73;
+  --line: #d2d2d7;
+  --link: #0066cc;
+  --blue: #0071e3;
+  --red: #e30000;
+  --orange: #bf5b00;
+  --green: #1d7f35;
+  --purple: #8944ab;
+  --shadow: 0 30px 60px -20px rgba(0,0,0,.25), 0 0 0 1px rgba(0,0,0,.06);
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --bg-2: #101012;
+    --text: #f5f5f7;
+    --text-2: #a1a1a6;
+    --line: #38383c;
+    --link: #2997ff;
+    --blue: #2997ff;
+    --red: #ff6961;
+    --orange: #ff9f0a;
+    --green: #30d158;
+    --purple: #bf5af2;
+    --shadow: 0 30px 60px -20px rgba(0,0,0,.9), 0 0 0 1px rgba(255,255,255,.10);
+  }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.47 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased; overflow-x: hidden;
+}
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 6px; }
+.sprung { position: absolute; left: -9999px; top: 0; background: var(--text); color: var(--bg); padding: 8px 14px; z-index: 10; }
+.sprung:focus { left: 12px; top: 12px; }
+
+/* Kopf */
+.kopf {
+  position: sticky; top: 0; z-index: 5;
+  background: color-mix(in srgb, var(--bg) 80%, transparent);
+  backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+}
+.kopf-innen { max-width: 1024px; margin: 0 auto; padding: 0 22px; height: 48px; display: flex; align-items: center; gap: 24px; font-size: 13px; }
+.marke { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 15px; color: var(--text); }
+.marke img { width: 22px; height: 22px; }
+.kopf nav { margin-left: auto; display: flex; gap: 22px; }
+.kopf nav a { color: var(--text); opacity: .8; }
+.kopf nav a:hover { opacity: 1; text-decoration: none; }
+@media (max-width: 700px) { .kopf nav a:not(.sprache) { display: none; } }
+
+/* Typo */
+h1, h2, h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif; margin: 0; letter-spacing: -.022em; }
+h1 { font-size: clamp(44px, 7.5vw, 80px); line-height: 1.04; font-weight: 700; }
+h2 { font-size: clamp(34px, 5.2vw, 56px); line-height: 1.07; font-weight: 700; }
+h1, h2 { text-wrap: balance; }
+h3 { font-size: 21px; line-height: 1.2; font-weight: 600; letter-spacing: -.01em; }
+.augenbraue { font-size: clamp(17px, 2vw, 21px); font-weight: 600; margin: 0 0 10px; letter-spacing: -.01em; }
+.lede { font-size: clamp(19px, 2.3vw, 24px); line-height: 1.33; color: var(--text-2); font-weight: 500; letter-spacing: -.01em; margin: 18px 0 0; }
+.lede strong { color: var(--text); font-weight: 600; }
+.c-blue { color: var(--blue); } .c-red { color: var(--red); } .c-orange { color: var(--orange); }
+.c-green { color: var(--green); } .c-purple { color: var(--purple); }
+
+section { padding: 140px 22px; }
+.innen { max-width: 1024px; margin: 0 auto; }
+.weit { max-width: 1200px; margin: 0 auto; }
+.schmal { max-width: 720px; margin-left: auto; margin-right: auto; }
+.mitte { text-align: center; }
+.grau { background: var(--bg-2); }
+
+/* Held */
+.held { padding: 96px 22px 0; text-align: center; }
+.held .symbol { width: 96px; height: 96px; margin-bottom: 20px; }
+.held .name { font-size: 21px; font-weight: 600; margin: 0 0 12px; }
+.held .name span { color: var(--text-2); font-weight: 500; }
+.held .lede { max-width: 760px; margin: 22px auto 0; }
+.hinweis { margin: 26px 0 0; font-size: 14px; color: var(--text-2); }
+.hinweis b { color: var(--text); font-weight: 600; }
+.buehne { margin: 72px auto 0; max-width: 1200px; padding: 0 0; }
+.buehne img {
+  display: block; width: 100%; height: auto; border-radius: 14px 14px 0 0;
+  box-shadow: var(--shadow);
+  -webkit-mask-image: linear-gradient(180deg, #000 70%, transparent);
+  mask-image: linear-gradient(180deg, #000 70%, transparent);
+}
+
+/* Fragen */
+.fragen { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 64px; }
+@media (max-width: 860px) { .fragen { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .fragen { grid-template-columns: 1fr; } }
+.frage {
+  display: block; background: var(--bg); border-radius: 20px; padding: 28px 26px 24px; color: var(--text);
+  transition: transform .2s ease;
+}
+.frage:hover { text-decoration: none; transform: scale(1.015); }
+.frage .q { font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -.015em; display: block; min-height: 2.4em; }
+.frage .a { display: block; margin-top: 14px; font-size: 15px; font-weight: 500; }
+.frage .a::after { content: " ›"; }
+
+/* Bereiche */
+.bereich .kopfzeile { max-width: 760px; }
+.bild {
+  margin: 56px 0 0; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); background: var(--bg-2);
+}
+.bild img { display: block; width: 100%; height: auto; }
+.bild + figcaption, .bildunter { font-size: 13px; color: var(--text-2); margin-top: 14px; }
+/* Zwei Bilder nebeneinander, breiteres zuerst (Finanzen, F 21.12.2026) */
+.paar { display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px; margin-top: 24px; align-items: start; }
+@media (max-width: 760px) { .paar { grid-template-columns: 1fr; } }
+.paar figure { margin: 0; }
+.paar .bild { margin: 0; border-radius: 14px; }
+.paar figcaption { font-size: 14px; color: var(--text-2); margin-top: 10px; }
+.fakten { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 48px; }
+@media (max-width: 760px) { .fakten { grid-template-columns: 1fr; gap: 24px; } }
+.fakten p { margin: 6px 0 0; color: var(--text-2); font-size: 17px; }
+.fakten h3 { font-size: 19px; }
+
+/* Fragen in Worten (gezeichnet) */
+.gespraech { max-width: 680px; margin: 56px auto 0; display: flex; flex-direction: column; gap: 14px; }
+.blase { max-width: 85%; padding: 14px 18px; border-radius: 22px; font-size: 17px; line-height: 1.4; }
+.blase.ich { align-self: flex-end; background: var(--blue); color: #fff; border-bottom-right-radius: 6px; }
+.blase.er { align-self: flex-start; background: var(--bg); border-bottom-left-radius: 6px; box-shadow: 0 0 0 1px var(--line); }
+.blase .klein { display: block; margin-top: 8px; font-size: 14px; color: var(--link); }
+.zeile {
+  margin-top: 10px; display: flex; align-items: center; gap: 10px; padding: 14px 18px; border-radius: 16px;
+  background: var(--bg); box-shadow: 0 0 0 1px var(--line); color: var(--text-2); font-size: 16px;
+}
+.zeile .funke { color: var(--purple); }
+.zeile .mik { margin-left: auto; }
+
+/* Datenschutz */
+.dunkel-sektion { background: #000; color: #f5f5f7; }
+.dunkel-sektion .lede { color: #a1a1a6; }
+.dunkel-sektion .lede strong { color: #f5f5f7; }
+.schaubild { margin: 72px auto 0; max-width: 880px; }
+.schaubild svg { width: 100%; height: auto; display: block; }
+.schaubild text { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; fill: #f5f5f7; }
+.schaubild .t2 { fill: #a1a1a6; }
+.dunkel-sektion .fakten p { color: #a1a1a6; }
+.dunkel-sektion .fakten h3 { color: #f5f5f7; }
+.dunkel-sektion .fakten { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 860px) { .dunkel-sektion .fakten { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .dunkel-sektion .fakten { grid-template-columns: 1fr; } }
+.ehrlich { margin-top: 48px; font-size: 14px; color: #a1a1a6; }
+
+/* Voraussetzungen */
+.zahlen { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin-top: 56px; text-align: center; }
+@media (max-width: 760px) { .zahlen { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.zahlen .gross { display: block; font-size: clamp(32px, 4.5vw, 48px); font-weight: 700; letter-spacing: -.02em; line-height: 1.1; }
+.zahlen p { margin: 8px 0 0; color: var(--text-2); font-size: 15px; }
+.kleingedruckt { margin-top: 48px; color: var(--text-2); font-size: 15px; }
+
+/* Fuß */
+footer { background: var(--bg-2); color: var(--text-2); font-size: 12px; line-height: 1.5; padding: 32px 22px 48px; }
+footer .innen > * { margin: 0 0 10px; }
+footer .verlauf { border-top: 1px solid var(--line); padding-top: 16px; }
+footer a { color: var(--text); }
+
+/* Sanftes Auftauchen ohne Skript */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes auf { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+  .held > .innen > * { animation: auf .8s cubic-bezier(.2,.7,.2,1) both; }
+  .held > .innen > *:nth-child(2) { animation-delay: .06s; }
+  .held > .innen > *:nth-child(3) { animation-delay: .12s; }
+  .held > .innen > *:nth-child(4) { animation-delay: .18s; }
+  .held > .innen > *:nth-child(5) { animation-delay: .24s; }
+  .buehne { animation: auf 1s .3s cubic-bezier(.2,.7,.2,1) both; }
+}
+@media (max-width: 620px) { section { padding: 96px 18px; } }

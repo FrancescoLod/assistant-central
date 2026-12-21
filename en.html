@@ -3,25 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Assistant Central – your private assistant on the Mac</title>
-<meta name="description" content="Assistant Central brings emails, appointments, orders and finances together in one place. The language model runs locally on the Mac; personal data never goes to a cloud.">
+<title>Assistant Central – everything waiting for you, at a glance</title>
+<meta name="description" content="Assistant Central for the Mac shows which emails need a reply, which appointments are hidden in messages, where your parcels are and what is left of the month. The AI runs only on your Mac.">
 <meta name="color-scheme" content="light dark">
 <link rel="alternate" hreflang="de" href="de.html">
 <link rel="alternate" hreflang="en-GB" href="en.html">
 <link rel="icon" type="image/png" href="assets/app-symbol.png">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/seite.css">
 </head>
 <body>
+<!-- Seite seit 21.12.2026 (neuer Entwurf, englisch). Bilder: Ausschnitte aus dem Demo-Modus, nur erfundene Daten. -->
 <a class="sprung" href="#inhalt">Skip to content</a>
 
 <header class="kopf">
   <div class="kopf-innen">
-    <a class="marke" href="#inhalt"><img src="assets/app-symbol.png" alt="" width="24" height="24">Assistant Central</a>
+    <a class="marke" href="#inhalt"><img src="assets/app-symbol.png" alt="" width="22" height="22">Assistant Central</a>
     <nav aria-label="Page sections">
-      <a href="#bereiche">Features</a>
-      <a href="#datenschutz">Privacy</a>
+      <a href="#fragen">What it does</a>
+      <a href="#privat">Privacy</a>
       <a href="#voraussetzungen">Requirements</a>
-      <a href="#versionen">Versions</a>
       <a class="sprache" href="de.html" hreflang="de" lang="de">Deutsch</a>
     </nav>
   </div>
@@ -29,235 +29,181 @@
 
 <main id="inhalt">
 
-<!-- 1. Hero -->
+<!-- 1. Held: ein Satz, ein Bild -->
 <section class="held">
   <div class="innen">
-    <img class="symbol" src="assets/app-symbol.png" alt="" width="112" height="112">
-    <p class="vorzeile"><span class="neu">5.0</span> Assistant Central</p>
-    <p class="unterzeile">Your Personal AI-ssistant for the Mac</p>
-    <h1 class="verlauf-text">What’s waiting for you.<br>In one place. Only on your Mac.</h1>
-    <p class="lead schmal">A private assistant for macOS. It reads your emails, chats, calendars, orders and accounts, sorts them with a language model that runs right inside the app, and shows you what is urgent. None of your personal data goes to a cloud.</p>
-    <div class="knoepfe">
-      <a class="knopf" href="#bereiche">See the features</a>
-      <a class="knopf zweit" href="#datenschutz">How it stays private</a>
-    </div>
-    <ul class="chips" role="list"><li>AI runs locally on your Mac</li><li>No cloud for your data</li><li>Acts only when you click</li></ul>
-
-    <figure class="buehne">
-      <picture><source srcset="assets/fotos/en-dunkel-uebersicht.png" media="(prefers-color-scheme: dark)"><img class="foto" src="assets/fotos/en-hell-uebersicht.png" alt="Screenshot from demo mode: Overview with appointment suggestions, replies needed, to-dos, appointments and orders, sample data only." width="3200" height="2000" loading="eager" decoding="async"></picture>
-      <figcaption>Screenshot from demo mode. You build the Overview yourself from tiles.</figcaption>
-    </figure>
+    <img class="symbol" src="assets/app-symbol.png" alt="" width="96" height="96">
+    <p class="name">Assistant Central <span>for macOS</span></p>
+    <h1>Everything waiting for you.<br>At a glance.</h1>
+    <p class="lede">Which email needs a reply, which appointment is hidden in a message, where your parcel is and what is left of the month. <strong>Sorted by an AI that runs only on your Mac.</strong></p>
+    <p class="hinweis"><b>A private project.</b> This page introduces the app; there is no download.</p>
   </div>
+  <figure class="buehne">
+    <picture><source srcset="assets/ausschnitte/en-dunkel-uebersicht.jpg" media="(prefers-color-scheme: dark)"><img src="assets/ausschnitte/en-hell-uebersicht.jpg" alt="The app’s Overview in demo mode: two appointment suggestions from messages with an Add button at the top, below them Needs reply, To do, Awaiting reply, appointments for the next seven days and orders. Invented sample data only." width="3043" height="1099" loading="eager" decoding="async"></picture>
+  </figure>
 </section>
 
-<!-- 2. Areas -->
-<section id="bereiche" class="alt">
+<!-- 2. Das Problem als Fragen -->
+<section id="fragen" class="grau">
   <div class="innen">
-    <div class="mitte schmal" style="margin-bottom:72px">
-      <h2>Five areas, one glance.</h2>
-      <p class="lead">Overview, Correspondence, Appointments, Orders and Finances each have their own colour and a count in the sidebar. The app only reads, and only acts when you click.</p>
+    <div class="schmal mitte">
+      <h2>Scattered across many apps.<br>Gathered in one place.</h2>
+      <p class="lede">Mail, Messages, Calendar, shipping emails and your bank account show you everything. Assistant Central shows you only what you need to do, and answers the questions you would otherwise piece together by hand.</p>
     </div>
-
-    <div class="bereich" id="korrespondenz">
-      <div class="text">
-        <h3><span class="farbe bg-blue" aria-hidden="true"></span>Correspondence</h3>
-        <ul>
-          <li>Shows only the emails that need a reply or an action, plus the emails you sent that have not had an answer yet.</li>
-          <li>A timeline sorts them into Overdue, Today, This Week and Later. Deadlines are orange, anything overdue is red.</li>
-          <li>When you click, the assistant drafts a reply or a follow-up. Nothing is sent until you send it in Apple Mail.</li>
-          <li>Done, Archive or Snooze with a keyboard shortcut, and ⌘Z undoes any of them.</li>
-        </ul>
-      </div>
-      <figure>
-        <picture><source srcset="assets/fotos/en-dunkel-mail.png" media="(prefers-color-scheme: dark)"><img class="foto" src="assets/fotos/en-hell-mail.png" alt="Screenshot from demo mode: Correspondence with key figures, a four-column timeline and follow-ups, sample data only." width="3200" height="2000" loading="lazy" decoding="async"></picture>
-        <figcaption>Correspondence as a timeline, demo mode.</figcaption>
-      </figure>
-    </div>
-
-    <div class="bereich links" id="termine" style="margin-top:96px">
-      <div class="text">
-        <h3><span class="farbe bg-red" aria-hidden="true"></span>Appointments</h3>
-        <ul>
-          <li>Appointments from your calendar, emails and chats in one strip for today and the next seven days.</li>
-          <li>Spots deadlines and suggested dates in messages and tells you whether you are free at that time.</li>
-          <li>Nothing goes into your calendar until you confirm it, and anything already there is not shown twice.</li>
-          <li>Clashes have a red outline; free evenings are listed underneath.</li>
-        </ul>
-      </div>
-      <figure>
-        <picture><source srcset="assets/fotos/en-dunkel-termine.png" media="(prefers-color-scheme: dark)"><img class="foto" src="assets/fotos/en-hell-termine.png" alt="Screenshot from demo mode: Appointments with tiles, an eight-day strip, a month sheet and suggestions from messages, sample data only." width="3200" height="2000" loading="lazy" decoding="async"></picture>
-        <figcaption>Appointments with the “Today + 7 days” strip, demo mode.</figcaption>
-      </figure>
-    </div>
-
-    <div class="bereich" id="bestellungen" style="margin-top:96px">
-      <div class="text">
-        <h3><span class="farbe bg-orange" aria-hidden="true"></span>Orders and parcels</h3>
-        <ul>
-          <li>Finds order and shipping emails on its own and shows each delivery as a card with its progress.</li>
-          <li>“To clarify” flags a delivery date that has passed, a problem, or a missing tracking number.</li>
-          <li>Parcels ready for collection at a shop or parcel locker come first, with a notification if you want one.</li>
-          <li>Parcel tracking stays off until you switch it on, and then sends only the tracking number.</li>
-        </ul>
-      </div>
-      <figure>
-        <picture><source srcset="assets/fotos/en-dunkel-bestellungen.png" media="(prefers-color-scheme: dark)"><img class="foto" src="assets/fotos/en-hell-bestellungen.png" alt="Screenshot from demo mode: Orders with key figures and cards with progress bars, one to clarify, sample data only." width="3200" height="2000" loading="lazy" decoding="async"></picture>
-        <figcaption>Orders as cards, demo mode.</figcaption>
-      </figure>
-    </div>
-
-    <div class="bereich links" id="finanzen" style="margin-top:96px">
-      <div class="text">
-        <h3><span class="farbe bg-green" aria-hidden="true"></span>Finances and receipts</h3>
-        <ul>
-          <li>Pulls transactions from MoneyMoney and from bank statements and analyses them on the Mac: monthly letter, budget pots, categories, money flow.</li>
-          <li>Recognises subscriptions and contracts, shows what has gone up, and reminds you of notice periods that appear word for word in an email.</li>
-          <li>Matches invoice emails to transactions; you confirm with “Correct” or “Not correct”.</li>
-          <li>Checked invoices are filed as PDFs in a Receipts folder, sorted by year. The app never overwrites or deletes anything there.</li>
-        </ul>
-      </div>
-      <figure>
-        <picture><source srcset="assets/fotos/en-dunkel-finanzen-monatsbrief.png" media="(prefers-color-scheme: dark)"><img class="foto" src="assets/fotos/en-hell-finanzen-monatsbrief.png" alt="Screenshot from demo mode: Finances with the monthly letter, current account budget and savings, all amounts made up." width="3200" height="2000" loading="lazy" decoding="async"></picture>
-        <figcaption>Monthly letter with made-up amounts, demo mode.</figcaption>
-      </figure>
-    </div>
-
-    <div class="bereich" id="diskret" style="margin-top:96px">
-      <div class="text">
-        <h3><span class="farbe bg-purple" aria-hidden="true"></span>Hide discreetly</h3>
-        <ul>
-          <li>People, keywords or single items disappear from the whole assistant, including every count.</li>
-          <li>The rules are stored encrypted (AES-GCM), with the key in this Mac’s keychain.</li>
-          <li>Viewing or restoring them needs Touch ID or your Mac password.</li>
-          <li>Every rule expires after a period you choose (90 days by default).</li>
-        </ul>
-      </div>
-      <figure>
-        <div class="win" role="img" aria-label="Illustration: locked list of discreet rules with a fingerprint symbol and a Show with Touch ID button.">
-          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><b>Settings · Privacy</b></div>
-          <div class="win-body ohne-seite" aria-hidden="true">
-            <div class="schloss">
-              <svg class="fingerabdruck" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path class="c-red" d="M20 50c-4-6-6-12-6-18a18 18 0 0 1 36 0"/><path d="M26 54c-3-6-5-13-5-22a11 11 0 0 1 22 0c0 6 1 11 3 15"/><path d="M32 32c0 10 2 17 6 23"/><path d="M14 22a22 22 0 0 1 36 0"/></svg>
-              <strong>Discreet rules are locked</strong>
-              <span style="color:var(--text-2)">3 rules active · next expires in 42 days</span>
-              <span class="knopf" style="font-size:12px;padding:6px 14px">Show with Touch ID</span>
-            </div>
-          </div>
-        </div>
-        <figcaption>Locked until you identify yourself. Sample view.</figcaption>
-      </figure>
-    </div>
-
-    <div class="bereich links" id="eingabe" style="margin-top:96px">
-      <div class="text">
-        <h3><span class="farbe bg-gray" aria-hidden="true"></span>Ask in plain words</h3>
-        <ul>
-          <li>Every area has an input line at the bottom, dictation included. ⌘N puts the cursor in it.</li>
-          <li>“Email to … about …”: the assistant finds the earlier exchange, works out the recipient and writes a draft.</li>
-          <li>Money questions such as “How much went on insurance in November?” are answered from your transactions.</li>
-          <li>Other requests become to-dos. Nothing is ever sent on its own.</li>
-        </ul>
-      </div>
-      <figure>
-        <div class="win" role="img" aria-label="Illustration: input line with a spending question and the assistant’s answer above it, sample data.">
-          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><b>Finances</b></div>
-          <div class="win-body ohne-seite" aria-hidden="true">
-            <div class="haupt" style="min-height:230px">
-              <div class="antwort"><div class="wer">Assistant</div>In November €186.40 went on insurance: contents €14.90, liability €6.50 and the annual car insurance instalment of €165.00.</div>
-              <div class="antwort"><div class="wer">Assistant</div>A draft to Sample Lettings is ready in Correspondence. Subject: “Heating in the flat”. <span class="c-blue">Open in Apple Mail</span></div>
-              <div class="eingabe"><span>How much went on insurance in November?</span><span class="mik">🎙</span></div>
-            </div>
-          </div>
-        </div>
-        <figcaption>Input line with a made-up answer.</figcaption>
-      </figure>
+    <div class="fragen">
+      <a class="frage" href="#korrespondenz"><span class="q">Who do I still owe a reply?</span><span class="a c-blue">Correspondence</span></a>
+      <a class="frage" href="#korrespondenz"><span class="q">Who hasn’t replied to me?</span><span class="a c-blue">Follow Up</span></a>
+      <a class="frage" href="#termine"><span class="q">Am I free on Thursday?</span><span class="a c-red">Appointments</span></a>
+      <a class="frage" href="#bestellungen"><span class="q">Where is my parcel?</span><span class="a c-orange">Orders</span></a>
+      <a class="frage" href="#finanzen"><span class="q">How much is left this month?</span><span class="a c-green">Finances</span></a>
+      <a class="frage" href="#fragen-in-worten"><span class="q">How much went on insurance in November?</span><span class="a c-purple">Just ask</span></a>
     </div>
   </div>
 </section>
 
-<!-- 3. Privacy -->
-<section id="datenschutz">
-  <div class="innen">
-    <div class="mitte schmal">
-      <h2>Private, because it stays on the Mac.</h2>
-      <p class="lead">The language model runs with MLX inside the app’s own process. There is no server, no account and no network connection for your content.</p>
+<!-- 3. Korrespondenz -->
+<section id="korrespondenz" class="bereich">
+  <div class="weit">
+    <div class="kopfzeile">
+      <p class="augenbraue c-blue">Correspondence</p>
+      <h2>Only the emails that want something from you.</h2>
+      <p class="lede">The assistant reads Mail and Messages and sorts by urgency: <strong>Overdue, Today, This Week, Later.</strong> Below that, who you are still waiting on.</p>
     </div>
-    <figure class="schaubild" style="margin-top:40px">
-      <svg viewBox="0 0 900 360" role="img" aria-labelledby="sb-titel sb-text">
-        <title id="sb-titel">Diagram: where data goes</title>
-        <desc id="sb-text">Apple Mail, Messages, Calendar and MoneyMoney feed data to Assistant Central. The app and the language model both sit inside the Mac. The path to a cloud is crossed out. Only two switches, both off by default, send minimal details out: parcel tracking sends the tracking number, and place matching sends the place text to Apple Maps.</desc>
-        <rect class="rahmen" x="10" y="10" width="640" height="340" rx="22"/>
-        <text x="34" y="44" font-size="18" font-weight="700">Your Mac</text>
-        <rect class="feld" x="34" y="70" width="170" height="46" rx="10"/><text x="119" y="99" font-size="15" text-anchor="middle">Apple Mail</text>
-        <rect class="feld" x="34" y="128" width="170" height="46" rx="10"/><text x="119" y="157" font-size="15" text-anchor="middle">Messages</text>
-        <rect class="feld" x="34" y="186" width="170" height="46" rx="10"/><text x="119" y="215" font-size="15" text-anchor="middle">Calendar</text>
-        <rect class="feld" x="34" y="244" width="170" height="46" rx="10"/><text x="119" y="273" font-size="15" text-anchor="middle">MoneyMoney</text>
-        <path class="pfeil" d="M204 93 L280 160 M204 151 L280 170 M204 209 L280 190 M204 267 L280 200"/>
-        <rect class="app" x="282" y="110" width="200" height="130" rx="16"/>
-        <text x="382" y="150" font-size="17" font-weight="700" text-anchor="middle">Assistant Central</text>
-        <text class="t2" x="382" y="176" font-size="13" text-anchor="middle">reads only, stores results</text>
-        <rect class="feld" x="302" y="192" width="160" height="36" rx="8"/>
-        <text x="382" y="215" font-size="13" text-anchor="middle">Language model (MLX)</text>
-        <text class="t2" x="382" y="300" font-size="13" text-anchor="middle">Saved state and discreet rules encrypted</text>
-        <path class="pfeil" d="M482 150 L700 150"/>
-        <line class="zu" x1="580" y1="132" x2="610" y2="168"/><line class="zu" x1="610" y1="132" x2="580" y2="168"/>
-        <text x="760" y="145" font-size="16" font-weight="700" text-anchor="middle">Cloud</text>
-        <text class="t2" x="760" y="166" font-size="13" text-anchor="middle">no content</text>
-        <path class="opt" d="M482 225 L700 255"/>
-        <text x="770" y="246" font-size="13" text-anchor="middle">only if switched on:</text>
-        <text class="t2" x="770" y="266" font-size="13" text-anchor="middle">tracking number,</text>
-        <text class="t2" x="770" y="284" font-size="13" text-anchor="middle">place text to Apple Maps</text>
+    <figure class="bild"><picture><source srcset="assets/ausschnitte/en-dunkel-mail.jpg" media="(prefers-color-scheme: dark)"><img src="assets/ausschnitte/en-hell-mail.jpg" alt="Correspondence timeline in demo mode with four columns, Overdue, Today, This Week and Later, and below them Follow Up with two sent emails without a reply. Invented sample data." width="2665" height="662" loading="lazy" decoding="async"></picture></figure>
+    <div class="fakten">
+      <div><h3>Draft on a click</h3><p>The assistant drafts a reply or a friendly reminder. Nothing is sent until you send it in Apple Mail.</p></div>
+      <div><h3>Deadlines in view</h3><p>Deadlines show in orange, anything overdue in red. Numbers in the sidebar show how much is open.</p></div>
+      <div><h3>Done quickly</h3><p>Done, Archive and Snooze by keyboard shortcut. ⌘Z undoes every step.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Termine -->
+<section id="termine" class="bereich grau">
+  <div class="weit">
+    <div class="kopfzeile">
+      <p class="augenbraue c-red">Appointments</p>
+      <h2>The appointment is in the message. Now it’s in your calendar too.</h2>
+      <p class="lede">“Run on Tuesday at half six?” The assistant spots suggestions and deadlines in emails and chats and tells you straight away <strong>whether you are free at that time.</strong></p>
+    </div>
+    <figure class="bild"><picture><source srcset="assets/ausschnitte/en-dunkel-termine.jpg" media="(prefers-color-scheme: dark)"><img src="assets/ausschnitte/en-hell-termine.jpg" alt="Appointments in demo mode: on the left Don’t Forget with four dates from emails, on the right To Decide with two suggestions from messages, each free in the calendar, with a To Calendar button. Invented sample data." width="1760" height="484" loading="lazy" decoding="async"></picture></figure>
+    <div class="fakten">
+      <div><h3>You decide</h3><p>An appointment goes into your calendar only once you confirm it.</p></div>
+      <div><h3>Nothing twice</h3><p>What is already in your calendar, the assistant doesn’t show again.</p></div>
+      <div><h3>Today and seven days</h3><p>A time strip shows the week. Clashes are outlined in red, free evenings are listed below.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Bestellungen -->
+<section id="bestellungen" class="bereich">
+  <div class="weit">
+    <div class="kopfzeile">
+      <p class="augenbraue c-orange">Orders</p>
+      <h2>Every parcel. No searching.</h2>
+      <p class="lede">Order and shipping emails turn into cards with progress by themselves. If the delivery day has passed or the tracking number is missing, <strong>it appears under “To clarify”.</strong></p>
+    </div>
+    <figure class="bild"><picture><source srcset="assets/ausschnitte/en-dunkel-bestellungen.jpg" media="(prefers-color-scheme: dark)"><img src="assets/ausschnitte/en-hell-bestellungen.jpg" alt="Orders in demo mode as cards with four-step progress from Ordered to Delivered: one out for delivery today, one shipped, one ordered and waiting. Invented sample data." width="2659" height="440" loading="lazy" decoding="async"></picture></figure>
+    <div class="fakten">
+      <div><h3>Ready for pickup first</h3><p>If something is waiting at a shop or parcel locker, it goes to the top, with a notification if you like.</p></div>
+      <div><h3>Tracking only if you want it</h3><p>Parcel tracking is off until you switch it on. Then only the tracking number goes out.</p></div>
+      <div><h3>Choose the period</h3><p>14 days, month, year or all time, with search across older orders.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Finanzen -->
+<section id="finanzen" class="bereich grau">
+  <div class="weit">
+    <div class="kopfzeile">
+      <p class="augenbraue c-green">Finances</p>
+      <h2>Your month at a glance.</h2>
+      <p class="lede">Transactions from MoneyMoney or bank statements are analysed on the Mac: <strong>what has been spent, what is left</strong>, which subscriptions are running and what has gone up in price.</p>
+    </div>
+    <figure class="bild"><picture><source srcset="assets/ausschnitte/en-dunkel-finanzen.jpg" media="(prefers-color-scheme: dark)"><img src="assets/ausschnitte/en-hell-finanzen.jpg" alt="Monthly letter in demo mode: the current account with its budget bar, amount spent and amount left, the reserve in the savings account and the largest payment of the month. All amounts invented." width="2144" height="450" loading="lazy" decoding="async"></picture></figure>
+    <div class="fakten">
+      <div><h3>Subscriptions and contracts</h3><p>Spots recurring payments, shows price rises and reminds you of notice periods mentioned in an email.</p></div>
+      <div><h3>Receipts by themselves</h3><p>Invoice emails are matched to transactions. You confirm, and the app files the PDF by year in a folder of your choice, never overwriting anything.</p></div>
+      <div><h3>Budget and pots</h3><p>Categories, pots with a budget, fixed costs, money flow and a view of the whole year.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Fragen in Worten -->
+<section id="fragen-in-worten">
+  <div class="innen">
+    <div class="schmal mitte">
+      <p class="augenbraue c-purple">Just ask</p>
+      <h2>Say what you need.</h2>
+      <p class="lede">At the bottom of every area there is an input line, dictation included. The assistant answers questions about money from your transactions, writes emails as drafts and turns everything else into a task.</p>
+    </div>
+    <div class="gespraech" role="img" aria-label="Drawn example with invented data: a question about insurance spending in November and the answer with three items; a request for an email to the letting agent and the note that the draft is ready.">
+      <div class="blase ich" aria-hidden="true">How much went on insurance in November?</div>
+      <div class="blase er" aria-hidden="true">€186.40: contents €14.90, liability €6.50 and the annual car insurance instalment of €165.00.</div>
+      <div class="blase ich" aria-hidden="true">Email the letting agent about the heating</div>
+      <div class="blase er" aria-hidden="true">The draft to Sample Lettings is ready, subject “Heating in the flat”.<span class="klein">Open in Apple Mail</span></div>
+      <div class="zeile" aria-hidden="true"><span class="funke">✦</span>Task for the assistant …<svg class="mik" width="14" height="18" viewBox="0 0 14 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="4" y="1" width="6" height="10" rx="3"/><path d="M1 8a6 6 0 0 0 12 0M7 14v3"/></svg></div>
+    </div>
+    <p class="bildunter mitte">Drawn example, invented amounts.</p>
+  </div>
+</section>
+
+<!-- 8. Datenschutz -->
+<section id="privat" class="dunkel-sektion">
+  <div class="innen">
+    <div class="schmal mitte">
+      <h2>Your data stays<br>where it belongs.</h2>
+      <p class="lede">The language model runs inside the app, on your Mac. <strong>No server, no account, no content in the cloud.</strong></p>
+    </div>
+    <figure class="schaubild">
+      <svg viewBox="0 0 880 330" role="img" aria-labelledby="sb-t sb-d">
+        <title id="sb-t">Diagram: where your data stays</title>
+        <desc id="sb-d">Apple Mail, Messages, Calendar and MoneyMoney supply data to Assistant Central. The app and the language model sit inside the Mac. No path leads to the cloud. Only two switches, off by default, send minimal details out: the tracking number for parcel tracking and the place of an appointment to Apple Maps.</desc>
+        <defs><linearGradient id="sb-g" x1="0" x2="1"><stop offset="0" stop-color="#2997ff"/><stop offset="1" stop-color="#bf5af2"/></linearGradient></defs>
+        <rect x="6" y="6" width="600" height="318" rx="28" fill="#1c1c1e" stroke="#3a3a3c" stroke-width="1.5"/>
+        <text x="34" y="46" font-size="15" class="t2" letter-spacing=".08em">YOUR MAC</text>
+        <g font-size="15">
+          <rect x="34" y="70" width="150" height="44" rx="12" fill="#2c2c2e"/><text x="109" y="97" text-anchor="middle">Apple Mail</text>
+          <rect x="34" y="126" width="150" height="44" rx="12" fill="#2c2c2e"/><text x="109" y="153" text-anchor="middle">Messages</text>
+          <rect x="34" y="182" width="150" height="44" rx="12" fill="#2c2c2e"/><text x="109" y="209" text-anchor="middle">Calendar</text>
+          <rect x="34" y="238" width="150" height="44" rx="12" fill="#2c2c2e"/><text x="109" y="265" text-anchor="middle">MoneyMoney</text>
+        </g>
+        <path d="M184 92 C240 92 240 176 300 176 M184 148 L300 176 M184 204 L300 176 M184 260 C240 260 240 176 300 176" stroke="#636366" stroke-width="1.5" fill="none"/>
+        <rect x="300" y="106" width="270" height="140" rx="22" fill="none" stroke="url(#sb-g)" stroke-width="2.5"/>
+        <text x="435" y="150" font-size="19" font-weight="700" text-anchor="middle">Assistant Central</text>
+        <rect x="335" y="172" width="200" height="44" rx="12" fill="#2c2c2e"/>
+        <text x="435" y="199" font-size="15" text-anchor="middle">Language model, local</text>
+        <path d="M606 176 L700 176" stroke="#636366" stroke-width="1.5" stroke-dasharray="2 6" stroke-linecap="round"/>
+        <circle cx="653" cy="176" r="15" fill="#000" stroke="#ff6961" stroke-width="2"/>
+        <path d="M645 168 L661 184 M661 168 L645 184" stroke="#ff6961" stroke-width="2.5" stroke-linecap="round"/>
+        <text x="780" y="170" font-size="19" font-weight="700" text-anchor="middle">Cloud</text>
+        <text x="780" y="194" font-size="14" text-anchor="middle" class="t2">no content</text>
       </svg>
-      <figcaption>What goes where. Dashed: only after you switch it on.</figcaption>
     </figure>
-    <div class="raster">
-      <div class="kasten"><h3>Local model</h3><p>A language model is stored as a file on the Mac and runs inside the app. It is never downloaded again from the network.</p></div>
-      <div class="kasten"><h3>Data minimisation</h3><p>The app stores results and references, not email text. Logs contain only states and numbers.</p></div>
-      <div class="kasten"><h3>Nothing without a click</h3><p>Sending, deleting, moving and archiving only happen when you click. ⌘Z undoes actions.</p></div>
-      <div class="kasten"><h3>Exclude accounts</h3><p>Whole email accounts and domains can be excluded; the app then reads them in no area at all.</p></div>
+    <div class="fakten">
+      <div><h3>Nothing without a click</h3><p>Sending, deleting, moving and archiving happen only when you click.</p></div>
+      <div><h3>Data-sparing</h3><p>Results and references are stored, not email texts.</p></div>
+      <div><h3>Hide discreetly</h3><p>People or keywords disappear everywhere, from every number too. Back only with Touch ID.</p></div>
+      <div><h3>Exclude accounts</h3><p>Whole mail accounts and domains are then not read in any area.</p></div>
     </div>
-    <p class="schmal" style="margin-top:28px;color:var(--text-2);font-size:15px">To be fair about it: checked invoice PDFs are filed in a Receipts folder in your iCloud Drive so you can find them on all your devices. Parcel tracking (DHL, Ship24) and place matching via Apple Maps stay off until you switch them on.</p>
+    <p class="ehrlich schmal mitte">Only two features go online, and both are off until you switch them on: parcel tracking asks DHL or Ship24 for the tracking number only. Place matching sends Apple Maps only the place of an appointment.</p>
   </div>
 </section>
 
-<!-- 4. Requirements -->
-<section id="voraussetzungen" class="alt">
+<!-- 9. Voraussetzungen -->
+<section id="voraussetzungen" class="grau">
   <div class="innen">
-    <div class="mitte schmal">
-      <h2>Requirements</h2>
-      <p class="lead">The model works on the Mac itself, so the app needs a Mac with Apple silicon and plenty of memory.</p>
+    <div class="schmal mitte">
+      <h2>What your Mac needs.</h2>
+      <p class="lede">The AI works on the Mac itself. For that it needs an Apple chip and plenty of memory.</p>
     </div>
-    <div class="raster">
-      <div class="kasten"><span class="gross">Apple silicon</span><p>A Mac with an M-series chip. MLX only runs there.</p></div>
-      <div class="kasten"><span class="gross">macOS 26</span><p>or later.</p></div>
-      <div class="kasten"><span class="gross">48 GB</span><p>of memory recommended, at least 32 GB (not tested). The model uses about 24 GB while working.</p></div>
-      <div class="kasten"><span class="gross">≈ 21 GB</span><p>of disk space for the Qwen3.6-35B-A3B (nvfp4) model, stored once on the Mac.</p></div>
+    <div class="zahlen">
+      <div><span class="gross">M chip</span><p>Mac with Apple silicon</p></div>
+      <div><span class="gross">macOS 26</span><p>or later</p></div>
+      <div><span class="gross">48 GB</span><p>memory recommended, 32 GB untested</p></div>
+      <div><span class="gross">21 GB</span><p>of space for the model, stored locally once</p></div>
     </div>
-    <p class="schmal mitte" style="margin-top:28px;color:var(--text-2);font-size:15px">You also need Apple Mail with your accounts set up. MoneyMoney is needed for Finances; bank statements can also be imported as files. The interface is available in German and English.</p>
-  </div>
-</section>
-
-<!-- 5. Versions and limits -->
-<section id="versionen">
-  <div class="innen bereich" style="align-items:start">
-    <div>
-      <h2>Versions</h2>
-      <ol class="verlauf" reversed>
-        <li><span class="nr">5.0</span><span class="wann">December 2026</span><p>Demo mode with made-up sample data for showing the app, in German and English. It never touches real data. The screenshots on this page come from it. Plus a more complete English interface.</p></li>
-        <li><span class="nr">4.0</span><span class="wann">December 2026</span><p>The language model runs with MLX right inside the app. No second service, about 10 GB less memory. Quicker to start, and Finances is much faster.</p></li>
-        <li><span class="nr">3.0</span><span class="wann">December 2026</span><p>Rebuilt from scratch as a native Mac app in Swift. Replaces the earlier assistant made of scripts and a web view.</p></li>
-      </ol>
-    </div>
-    <div>
-      <h2>Limits and work in progress</h2>
-      <ul class="grenzen">
-        <li><span class="etikett">Private</span> A personal project with a single user. There is currently no download and no support.</li>
-        <li>Only Apple Mail, Messages and Calendar are read. Other email apps are not supported.</li>
-        <li>Finances need MoneyMoney and are designed for euros and German banks.</li>
-        <li>Depending on the Mac, an answer from the model takes from a few seconds to several minutes.</li>
-        <li>No iPhone or iPad. The app runs only on the Mac.</li>
-      </ul>
-    </div>
+    <p class="kleingedruckt schmal mitte">Plus Apple Mail with accounts set up; for finances, MoneyMoney or bank statements as files. Interface in German and English. Limits: only Apple Mail, Messages and Calendar as sources, finances designed for euros and German banks, no iPhone or iPad. Depending on the Mac, an answer takes seconds to minutes.</p>
   </div>
 </section>
 
@@ -265,10 +211,11 @@
 
 <footer>
   <div class="innen">
-    <p><strong>All images on this page contain only made-up sample data.</strong> The screenshots come from the app’s demo mode; the other images are illustrations. Names, amounts, appointments and orders are invented; any resemblance to real people or companies is coincidental.</p>
-    <p>Apple, Mac, macOS, Apple silicon, Apple Mail, iCloud Drive, Touch ID and Apple Maps are trademarks of Apple Inc. MoneyMoney is a trademark of its owner. DHL and Ship24 are trademarks of their respective owners. Qwen is a model by Alibaba Cloud. This page is not affiliated with any of these companies.</p>
-    <p id="note-website"><strong>Privacy note for this website.</strong> The site is hosted on GitHub Pages; GitHub technically processes visitors' IP addresses and stores them in server logs. The site itself sets no cookies, uses no tracking or analytics and loads nothing from other servers. No company is behind the site; it presents a private project.</p>
-    <p><a href="imprint.html">Imprint</a> · Licence: private project, all rights reserved. · Current as of version 5.0, December 2026 · <a href="de.html" hreflang="de" lang="de">Deutsche Fassung</a></p>
+    <p class="verlauf"><strong>New in 5.0:</strong> demo mode with invented data, the source of the pictures on this page. <strong>4.0:</strong> language model with MLX inside the app. <strong>3.0:</strong> rebuilt from scratch as a native Mac app.</p>
+    <p>All pictures show invented sample data only: cut-outs from the app’s demo mode, or drawn. Any resemblance to real people or companies is coincidental.</p>
+    <p>Apple, Mac, macOS, Apple silicon, Apple Mail, Touch ID and Apple Maps are trademarks of Apple Inc. MoneyMoney, DHL and Ship24 are trademarks of their owners. Qwen is a model by Alibaba Cloud. This page is not affiliated with any of these companies.</p>
+    <p><strong>Privacy notice for this website.</strong> The page is hosted on GitHub Pages; for technical reasons GitHub processes visitors’ IP addresses in server logs. The page itself sets no cookies, uses no tracking and loads nothing from third-party servers.</p>
+    <p><a href="imprint.html">Imprint</a> · Private project, all rights reserved · Current as of version 5.0, December 2026 · <a href="de.html" hreflang="de" lang="de">Deutsche Fassung</a></p>
   </div>
 </footer>
 </body>
